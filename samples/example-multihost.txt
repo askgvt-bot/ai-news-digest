@@ -1,0 +1,85 @@
+[ALEX]: Hey, welcome back to AI News Digest. I'm Alex.
+
+[JESSICA]: And I'm Jessica. It's Saturday night, February 8th, and oh boy, do we have drama for you tonight.
+
+[ALEX]: So much drama. Should we just dive straight into the Super Bowl stuff?
+
+[JESSICA]: I mean, we have to, right? Anthropic literally ran an ad dunking on OpenAI during the Super Bowl.
+
+[ALEX]: During the Super Bowl! The original version said, quote, "Ads are coming to AI, but not to Claude."
+
+[JESSICA]: Which is... I mean, that's a direct shot at ChatGPT. They're not even being subtle about it.
+
+[ALEX]: Zero subtlety. And Sam Altman, predictably, did not take it well.
+
+[JESSICA]: What did he say?
+
+[ALEX]: He called the ads "clearly dishonest" on social media.
+
+[JESSICA]: *laughs* Of course he did. Classic Sam.
+
+[ALEX]: But here's the interesting part - the version that actually aired was toned down. They changed it to "There is a time and place for ads. But not in Claude."
+
+[JESSICA]: Huh. So someone got cold feet.
+
+[ALEX]: Or the lawyers got involved.
+
+[JESSICA]: Always the lawyers. But honestly, I kind of respect the move? Like, they're competing on values now, not just who has the better model.
+
+[ALEX]: That's a really good point. It's not about benchmarks anymore. It's about trust.
+
+[JESSICA]: Speaking of Anthropic, they're also about to close a twenty billion dollar funding round?
+
+[ALEX]: Billion. With a B. Twenty billion dollars.
+
+[JESSICA]: That's... that's insane. How did we get here? This company started as like, a safety research project.
+
+[ALEX]: A bunch of people who left OpenAI because they were worried about safety, and now they're worth twenty billion.
+
+[JESSICA]: The irony is not lost on me.
+
+[ALEX]: *laughs* Right? Okay, switching gears. There's this really cool story about a guy from Sydney who's been secretly brokering peace between all the AI labs.
+
+[JESSICA]: Wait, what? Tell me more.
+
+[ALEX]: So his name is Manik Surtani. He built this coalition of like 130 companies - including OpenAI, Anthropic, Google, and Microsoft - all working together on keeping agentic AI open and interoperable.
+
+[JESSICA]: All of them? Working together?
+
+[ALEX]: All of them. Behind the scenes.
+
+[JESSICA]: That's actually kind of beautiful? Like, while they're throwing shade at each other publicly, someone's actually getting them to cooperate.
+
+[ALEX]: The adults in the room, working quietly while the CEOs tweet at each other.
+
+[JESSICA]: *laughs* I love that. Okay, last story. What do we got?
+
+[ALEX]: So Daniela Amodei, she's the co-founder of Anthropic, she had some interesting thoughts about AI and jobs this week.
+
+[JESSICA]: Oh boy. Here we go.
+
+[ALEX]: No, actually, it was pretty nuanced. She said, quote, "Humans plus AI together actually create more meaningful work."
+
+[JESSICA]: Okay, that's nice. But?
+
+[ALEX]: But... she also said companies might gradually need fewer entry-level and mid-level workers as AI handles more technical tasks.
+
+[JESSICA]: There's always a but.
+
+[ALEX]: There's always a but. Demis Hassabis from DeepMind said something similar - that the adjustments need to be careful and gradual.
+
+[JESSICA]: Which is corporate speak for "layoffs are coming, but we'll be nice about it."
+
+[ALEX]: *laughs* Basically, yeah.
+
+[JESSICA]: Alright, well, on that cheerful note...
+
+[ALEX]: Hey, at least we still have jobs. For now.
+
+[JESSICA]: For now. Thanks for listening everyone. Sweet dreams.
+
+[ALEX]: Don't let the AI take your job while you sleep.
+
+[JESSICA]: Alex!
+
+[ALEX]: *laughs* Goodnight everyone.

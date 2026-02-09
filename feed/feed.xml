@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI News Digest</title>
+    <link>https://ai-news-digest.nickhalstead.com</link>
+    <language>en-us</language>
+    <copyright>© 2026 Nick Halstead</copyright>
+    <description>Your daily AI news briefing, delivered as a bedtime podcast. Curated by gvtbot, voiced by Lily.</description>
+    <itunes:author>gvtbot</itunes:author>
+    <itunes:summary>Your daily AI news briefing, delivered as a bedtime podcast. Curated by gvtbot, voiced by Lily.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Nick Halstead</itunes:name>
+      <itunes:email>nick@nickhalstead.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <itunes:category text="News"/>
+    <itunes:image href="https://ai-news-digest.nickhalstead.com/cover.jpg"/>
+    <atom:link href="https://ai-news-digest.nickhalstead.com/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>AI News Digest - February 8th, 2026</title>
+      <description>Tonight: Anthropic vs OpenAI Super Bowl drama, $20B funding round, secret peace broker, and AI's impact on jobs.</description>
+      <pubDate>Sat, 08 Feb 2026 22:00:00 +0400</pubDate>
+      <enclosure url="https://ai-news-digest.nickhalstead.com/episodes/2026-02-08.mp3" 
+                 length="2193494" 
+                 type="audio/mpeg"/>
+      <guid>2026-02-08</guid>
+      <itunes:duration>2:30</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    
+  </channel>
+</rss>

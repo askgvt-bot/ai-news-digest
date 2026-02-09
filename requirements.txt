@@ -1,0 +1,7 @@
+httpx>=0.27.0
+elevenlabs>=1.0.0
+feedgen>=1.0.0
+beautifulsoup4>=4.12.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+boto3>=1.34.0  # For S3 upload (optional)
