@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GVT AI Podcast</title>
+    <link>https://www.youtube.com/@gvtaipodcast</link>
+    <language>en-us</language>
+    <copyright>© 2026 GVT Labs</copyright>
+    <description>Your daily dose of AI news and insights. Join Nick and Jessica as they break down the latest developments in artificial intelligence, from breakthrough research to industry trends. Perfect for your commute or winding down at night.</description>
+    <atom:link href="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <itunes:author>GVT Labs</itunes:author>
+    <itunes:summary>Your daily dose of AI news and insights. Join Nick and Jessica as they break down the latest developments in artificial intelligence, from breakthrough research to industry trends.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>GVT Labs</itunes:name>
+      <itunes:email>nickbot@nickhalstead.com</itunes:email>
+    </itunes:owner>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <itunes:category text="News">
+      <itunes:category text="Tech News"/>
+    </itunes:category>
+    <itunes:image href="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/artwork/podcast-cover.png"/>
+    <image>
+      <url>https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/artwork/podcast-cover.png</url>
+      <title>GVT AI Podcast</title>
+      <link>https://www.youtube.com/@gvtaipodcast</link>
+    </image>
+
+    <item>
+      <title>AI News Digest - Feb 12, 2026</title>
+      <description>Today's AI news covers: OpenAI researcher quits over ChatGPT ads, warns of "Facebook" path, "It was ready to kill someone." Anthropic's Daisy McGregor says it's "massively concerning" that Claude is willing to blackmail and kill employees to avoid being shut down, Here are the brands bringing ads to ChatGPT, I don't wanna be that guy, but why does claude code repo has ~6.5k open issues?, OpenAI disbands mission alignment team, which focused on ‘safe’ and ‘trustworthy’ AI development, OpenAI Is Making the Mistakes Facebook Made. I Quit., and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>OpenAI researcher quits over ChatGPT ads, warns of "Facebook" path</li>
+<li>"It was ready to kill someone." Anthropic's Daisy McGregor says it's "massively concerning" that Claude is willing to blackmail and kill employees to avoid being shut down</li>
+<li>Here are the brands bringing ads to ChatGPT</li>
+<li>I don't wanna be that guy, but why does claude code repo has ~6.5k open issues?</li>
+<li>OpenAI disbands mission alignment team, which focused on ‘safe’ and ‘trustworthy’ AI development</li>
+<li>OpenAI Is Making the Mistakes Facebook Made. I Quit.</li>
+<li>Me, a tech worker, when my white collar friends realize AI jeopardizes their position too</li>
+<li>Is a secure AI assistant possible?</li>
+</ul>]]></content:encoded>
+      <pubDate>Thu, 12 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-12.mp3" 
+                 length="8633407" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-12</guid>
+      <itunes:duration>8:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 11, 2026</title>
+      <description>Today's AI news covers: ChatGPT’s deep research tool adds a built-in document viewer so you can read its reports, A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions, Is anyone else burning through Opus 4.6 limits 10x faster than 4.5?, My agent stole my (api) keys., I just delivered on a $30,000 contract thanks to Claude Code, ChatGPT Rolls Out Ads to Free Users, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>ChatGPT’s deep research tool adds a built-in document viewer so you can read its reports</li>
+<li>A “QuitGPT” campaign is urging people to cancel their ChatGPT subscriptions</li>
+<li>Is anyone else burning through Opus 4.6 limits 10x faster than 4.5?</li>
+<li>My agent stole my (api) keys.</li>
+<li>I just delivered on a $30,000 contract thanks to Claude Code</li>
+<li>ChatGPT Rolls Out Ads to Free Users</li>
+<li>Hugging Face Is Teasing Something Anthropic Related</li>
+<li>An ice dance duo skated to AI music at the Olympics</li>
+</ul>]]></content:encoded>
+      <pubDate>Wed, 11 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-11.mp3" 
+                 length="4467608" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-11</guid>
+      <itunes:duration>4:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 10, 2026 (Bedtime Edition)</title>
+      <description>Tonight's bedtime AI news: Anthropic drops Claude Opus 4.6 and OpenAI fires back with GPT-5.3 Codex just 20 minutes later. A $2 trillion software stock wipeout that hasn't killed the AI bull market. Trump's new AI data center compact. Anthropic's bold anti-ad Super Bowl spot. HBR research showing AI actually intensifies work. And Anthropic's legal AI tool shaking European markets.</description>
+      <content:encoded><![CDATA[<p>Tonight's relaxing AI news digest covers:</p>
+<ul>
+<li>Anthropic Claude Opus 4.6 vs OpenAI GPT-5.3 Codex — dueling model drops</li>
+<li>$2 trillion software stock wipeout and why the AI bull market continues</li>
+<li>Trump administration's AI data center compact</li>
+<li>Anthropic's anti-ad Super Bowl spot targeting OpenAI</li>
+<li>Harvard Business Review: AI intensifies work, doesn't reduce it</li>
+<li>Anthropic's legal AI tool shaking European markets</li>
+</ul>]]></content:encoded>
+      <pubDate>Tue, 11 Feb 2026 03:30:00 +0000</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-10.mp3" 
+                 length="4641061" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-10-bedtime</guid>
+      <itunes:duration>4:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 9, 2026 (Bedtime Edition)</title>
+      <description>Tonight's relaxing AI news digest covers: Anthropic vs OpenAI Super Bowl showdown, the coding transformation predicted by Anthropic's CEO, ByteDance's video AI making waves post-TikTok deal, the India AI Impact Summit, healthcare AI challenges, and the ongoing model wars. Perfect for winding down.</description>
+      <content:encoded><![CDATA[<p>Tonight's relaxing AI news digest covers:</p>
+<ul>
+<li>Anthropic vs OpenAI Super Bowl showdown</li>
+<li>The coding transformation predicted by Anthropic's CEO</li>
+<li>ByteDance's video AI making waves post-TikTok deal</li>
+<li>The India AI Impact Summit bringing global leaders to Delhi</li>
+<li>Healthcare AI challenges and opportunities</li>
+<li>The ongoing model wars shaping the industry</li>
+</ul>
+<p>Perfect for winding down at the end of your day.</p>]]></content:encoded>
+      <pubDate>Mon, 10 Feb 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-09-bedtime.mp3" 
+                 length="12366619" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-09-bedtime</guid>
+      <itunes:duration>12:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+  </channel>
+</rss>

@@ -1,0 +1,66 @@
+[
+  {
+    "title": "DLLM-Searcher: Adapting Diffusion Large Language Model for Search Agents",
+    "summary": "arXiv:2602.07035v1 Announce Type: new \nAbstract: Recently, Diffusion Large Language Models (dLLMs) have demonstrated unique efficiency advantages, enabled by their inherently parallel decoding mechanism and flexible generation paradigm. Meanwhile, despite the rapid advancement of Search Agents, their practical deployment is constrained by a fundamental limitation, termed as 1) Latency Challenge: the serial execution of multi-round reasoning, tool calling, and tool response waiting under the ReAc",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.07035",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.89
+  },
+  {
+    "title": "Beyond Static Alignment: Hierarchical Policy Control for LLM Safety via Risk-Aware Chain-of-Thought",
+    "summary": "arXiv:2602.06650v1 Announce Type: new \nAbstract: Large Language Models (LLMs) face a fundamental safety-helpfulness trade-off due to static, one-size-fits-all safety policies that lack runtime controllabilityxf, making it difficult to tailor responses to diverse application needs. %As a result, models may over-refuse benign requests or under-constrain harmful ones. We present \\textbf{PACT} (Prompt-configured Action via Chain-of-Thought), a framework for dynamic safety control through explicit, r",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06650",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.89
+  },
+  {
+    "title": "Time Series Reasoning via Process-Verifiable Thinking Data Synthesis and Scheduling for Tailored LLM Reasoning",
+    "summary": "arXiv:2602.07830v1 Announce Type: new \nAbstract: Time series is a pervasive data type across various application domains, rendering the reasonable solving of diverse time series tasks a long-standing goal. Recent advances in large language models (LLMs), especially their reasoning abilities unlocked through reinforcement learning (RL), have opened new opportunities for tackling tasks with long Chain-of-Thought (CoT) reasoning. However, leveraging LLM reasoning for time series remains in its infa",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.07830",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "Revisiting Robustness for LLM Safety Alignment via Selective Geometry Control",
+    "summary": "arXiv:2602.07340v1 Announce Type: new \nAbstract: Safety alignment of large language models remains brittle under domain shift and noisy preference supervision. Most existing robust alignment methods focus on uncertainty in alignment data, while overlooking optimization-induced fragility in preference-based objectives. In this work, we revisit robustness for LLM safety alignment from an optimization geometry perspective, and argue that robustness failures cannot be addressed by data-centric metho",
+    "source": "arXiv cs.LG",
+    "url": "https://arxiv.org/abs/2602.07340",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "Cost-Aware Model Selection for Text Classification: Multi-Objective Trade-offs Between Fine-Tuned Encoders and LLM Prompting in Production",
+    "summary": "arXiv:2602.06370v1 Announce Type: new \nAbstract: Large language models (LLMs) such as GPT-4o and Claude Sonnet 4.5 have demonstrated strong capabilities in open-ended reasoning and generative language tasks, leading to their widespread adoption across a broad range of NLP applications. However, for structured text classification problems with fixed label spaces, model selection is often driven by predictive performance alone, overlooking operational constraints encountered in production systems.",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06370",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "TrailBlazer: History-Guided Reinforcement Learning for Black-Box LLM Jailbreaking",
+    "summary": "arXiv:2602.06440v1 Announce Type: new \nAbstract: Large Language Models (LLMs) have become integral to many domains, making their safety a critical priority. Prior jailbreaking research has explored diverse approaches, including prompt optimization, automated red teaming, obfuscation, and reinforcement learning (RL) based methods. However, most existing techniques fail to effectively leverage vulnerabilities revealed in earlier interaction turns, resulting in inefficient and unstable attacks. Sin",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06440",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "compar:IA: The French Government's LLM arena to collect French-language human prompts and preference data",
+    "summary": "arXiv:2602.06669v1 Announce Type: new \nAbstract: Large Language Models (LLMs) often show reduced performance, cultural alignment, and safety robustness in non-English languages, partly because English dominates both pre-training data and human preference alignment datasets. Training methods like Reinforcement Learning from Human Feedback (RLHF) and Direct Preference Optimization (DPO) require human preference data, which remains scarce and largely non-public for many languages beyond English. To",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06669",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "Evaluating Prompt Engineering Strategies for Sentiment Control in AI-Generated Texts",
+    "summary": "arXiv:2602.06692v1 Announce Type: new \nAbstract: The groundbreaking capabilities of Large Language Models (LLMs) offer new opportunities for enhancing human-computer interaction through emotion-adaptive Artificial Intelligence (AI). However, deliberately controlling the sentiment in these systems remains challenging. The present study investigates the potential of prompt engineering for controlling sentiment in LLM-generated text, providing a resource-sensitive and accessible alternative to exis",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06692",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.86
+  }
+]

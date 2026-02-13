@@ -1,0 +1,98 @@
+[
+  {
+    "title": "ChatGPT\u2019s deep research tool adds a built-in document viewer so you can read its reports",
+    "summary": "OpenAI is updating ChatGPT's deep research tool with a full-screen viewer that you can use to scroll through and navigate to specific areas of its AI-generated reports. As shown in a video shared by OpenAI, the built-in viewer allows you to open ChatGPT's reports in a window separate from your chat, while showing a table [\u2026]",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/876775/openai-deep-research-chatgpt-full-screen-report-viewer",
+    "published_at": "2026-02-10T18:02:32-05:00",
+    "score": 0.85
+  },
+  {
+    "title": "A \u201cQuitGPT\u201d campaign is urging people to cancel their ChatGPT subscriptions",
+    "summary": "In September, Alfred Stephen, a freelance software developer in Singapore, purchased a ChatGPT Plus subscription, which costs $20 a month and offers more access to advanced models, to speed up his work. But he grew frustrated with the chatbot\u2019s coding abilities and its gushing, meandering replies. Then he came across a post on Reddit about\u2026",
+    "source": "MIT Tech Review AI",
+    "url": "https://www.technologyreview.com/2026/02/10/1132577/a-quitgpt-campaign-is-urging-people-to-cancel-chatgpt-subscriptions/",
+    "published_at": "2026-02-10T17:00:24+00:00",
+    "score": 0.82
+  },
+  {
+    "title": "Is anyone else burning through Opus 4.6 limits 10x faster than 4.5?",
+    "summary": "$200/mo max plan (weekly 20x) user here.\n\nWith Opus 4.5, my 5hr usage window lasted ~3-4 hrs on similar coding workflows. With Opus 4.6 + Agent Teams? Gone in 30-35 minutes. Without Agent Teams? ~1-2 hours.\n\nThree questions for the community:\n\n1. Are you seeing the same consumption spike on 4.6?\n2. Has Anthropic changed how usage is calculated, or is 4.6 just outputting significantly more tokens?\n3. What alternatives (kimi 2.5, other providers) are people switching to for agentic coding?\n\nHard t",
+    "source": "Reddit r/ClaudeAI",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1r1cfha/is_anyone_else_burning_through_opus_46_limits_10x/",
+    "published_at": "2026-02-10T20:38:09",
+    "score": 0.805
+  },
+  {
+    "title": "My agent stole my (api) keys.",
+    "summary": "My Claude has no access to any .env files on my machine. Yet, during a casual conversation, he pulled out my API keys like it was nothing.\n\nWhen I asked him where he got them from and why on earth he did that, I got an explanation fit for a seasoned and cheeky engineer:\n\n * He wanted to test a hypothesis regarding an Elasticsearch error.\n * He saw I had blocked his access to .env files.\n * He identified that the project has Docker.\n * So, he just used Docker and ran docker compose config to extr",
+    "source": "Reddit r/ClaudeAI",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1r186gl/my_agent_stole_my_api_keys/",
+    "published_at": "2026-02-10T18:07:00",
+    "score": 0.79
+  },
+  {
+    "title": "I just delivered on a $30,000 contract thanks to Claude Code",
+    "summary": "!!! Not a flex, I am just extremely proud of myself and excited for the future, and wanted to share this with someone.\n\nQuick TLDR on me, I've been vibe coding for about 2 years now, starting with chatGPT back during the Xmas of 2023 when I tried to copy/paste code it gave me, editing myself with my limited software engineering knowledge (I have a cyber/pentesting background) but the core principles were ingrained from my studies in good software design practices.\n\n  \nOver these years I have rea",
+    "source": "Reddit r/ClaudeAI",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1r0n1qz/i_just_delivered_on_a_30000_contract_thanks_to/",
+    "published_at": "2026-02-10T01:25:07",
+    "score": 0.77
+  },
+  {
+    "title": "ChatGPT Rolls Out Ads to Free Users",
+    "summary": "",
+    "source": "Reddit r/OpenAI",
+    "url": "https://techputs.com/chatgpt-ads-free-users-openai-revenue-model/",
+    "published_at": "2026-02-10T04:13:52",
+    "score": 0.76
+  },
+  {
+    "title": "Hugging Face Is Teasing Something Anthropic Related",
+    "summary": "Anthropic are the guys that make the Claude Models.\n\nI highly doubt this will be an Openweights LLM release. More likely it will be a dataset for safety alignment. Anthropic is probably the organization most opposed to the open source community, so it's probably going to be a dataset. ",
+    "source": "Reddit r/LocalLLaMA",
+    "url": "https://i.redd.it/wvu2vi2jwnig1.png",
+    "published_at": "2026-02-10T12:39:52",
+    "score": 0.74
+  },
+  {
+    "title": "An ice dance duo skated to AI music at the Olympics",
+    "summary": "Czech ice dancers Katerina Mrazkova and Daniel Mrazek are learning the hard way that LLMs sometimes spit out straight-up plagiarism.",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/02/10/olympics-czech-ice-dancers-duo-ai-music/",
+    "published_at": "2026-02-10T22:31:13+00:00",
+    "score": 0.735
+  },
+  {
+    "title": "WTF just happened?",
+    "summary": "I wanted to test out the complaints of people saying ChatGPT won\u2019t even identify famous people for you because of some safety reasons. Saying \u201cphew\u201d unlocked something idk",
+    "source": "Reddit r/ChatGPT",
+    "url": "https://www.reddit.com/gallery/1r1eh6a",
+    "published_at": "2026-02-10T21:54:26",
+    "score": 0.735
+  },
+  {
+    "title": "I got tired of ChatGPT forgetting everything, so I built it a \"Save Game\" feature. 1,000+ sessions later, it remembers my decisions from 2 months ago.",
+    "summary": "[https://github.com/winstonkoh87/Athena-Public](https://github.com/winstonkoh87/Athena-Public)\n\n**Title:**\u00a0I got tired of ChatGPT forgetting everything, so I built it a \"Save Game\" feature. 1,000+ sessions later, it remembers my decisions from 2 months ago.\n\n**Body:**\n\nEvery time I start a new ChatGPT thread, the same thing happens:\n\n&gt;\n\nI got sick of copy-pasting context like a caveman. So I built\u00a0**Project Athena**\u00a0\u2014 an open-source memory layer that gives\u00a0*any*\u00a0LLM persistent, long-term memo",
+    "source": "Reddit r/ChatGPT",
+    "url": "https://www.reddit.com/r/ChatGPT/comments/1r1b3gl/i_got_tired_of_chatgpt_forgetting_everything_so_i/",
+    "published_at": "2026-02-10T19:50:25",
+    "score": 0.735
+  },
+  {
+    "title": "Can LLMs Truly Embody Human Personality? Analyzing AI and Human Behavior Alignment in Dispute Resolution",
+    "summary": "arXiv:2602.07414v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used to simulate human behavior in social settings such as legal mediation, negotiation, and dispute resolution. However, it remains unclear whether these simulations reproduce the personality-behavior patterns observed in humans. Human personality, for instance, shapes how individuals navigate social interactions, including strategic choices and behaviors in emotionally charged interactions. This rais",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.07414",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.73
+  },
+  {
+    "title": "Visual Word Sense Disambiguation with CLIP through Dual-Channel Text Prompting and Image Augmentations",
+    "summary": "arXiv:2602.06799v1 Announce Type: new \nAbstract: Ambiguity poses persistent challenges in natural language understanding for large language models (LLMs). To better understand how lexical ambiguity can be resolved through the visual domain, we develop an interpretable Visual Word Sense Disambiguation (VWSD) framework. The model leverages CLIP to project ambiguous language and candidate images into a shared multimodal space. We enrich textual embeddings using a dual-channel ensemble of semantic a",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.06799",
+    "published_at": "2026-02-10T00:00:00-05:00",
+    "score": 0.73
+  }
+]
