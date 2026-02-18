@@ -220,6 +220,24 @@ def main():
     print(f"\n🎉 Published!")
     print(f"   MP3: {mp3_url}")
     print(f"   Feed: {R2_PUBLIC_BASE}/feed.xml")
+    
+    # Step 6: Generate LinkedIn post draft
+    print(f"\n📝 Generating LinkedIn post draft...")
+    try:
+        linkedin_result = subprocess.run(
+            [sys.executable, str(Path(__file__).parent / "generate_linkedin_post.py"), "--date", date_str],
+            capture_output=True, text=True, timeout=120
+        )
+        if linkedin_result.returncode == 0:
+            linkedin_path = episode_dir / "linkedin_post.md"
+            if linkedin_path.exists():
+                print(f"   LinkedIn draft: {linkedin_path}")
+            else:
+                print(f"   LinkedIn script ran but no output file found")
+        else:
+            print(f"   LinkedIn generation failed: {linkedin_result.stderr[:200]}")
+    except Exception as e:
+        print(f"   LinkedIn generation skipped: {e}")
 
 
 if __name__ == "__main__":

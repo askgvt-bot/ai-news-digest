@@ -31,6 +31,140 @@
     </image>
 
     <item>
+      <title>AI News Digest - Feb 17, 2026</title>
+      <description>Today's AI news covers: ChatGPT vs. Gemini vs. Claude: How Generative AI Strategy Is Splitting by Workplace Purpose - KMJ, Anthropic, Pentagon Reportedly at Odds Over How Military Will Use Claude AI | PCMag, OpenAI Deprecates GPT-4o Access: Global Impact and Developer Alternatives | Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai, A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing, OpenAI Drops “Safety” and “No Financial Motive” from Mission, LLM Updates - Latest AI Model Releases, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>ChatGPT vs. Gemini vs. Claude: How Generative AI Strategy Is Splitting by Workplace Purpose - KMJ</li>
+<li>Anthropic, Pentagon Reportedly at Odds Over How Military Will Use Claude AI | PCMag</li>
+<li>OpenAI Deprecates GPT-4o Access: Global Impact and Developer Alternatives | Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai</li>
+<li>A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing</li>
+<li>OpenAI Drops “Safety” and “No Financial Motive” from Mission</li>
+<li>LLM Updates - Latest AI Model Releases</li>
+<li>ProMoral-Bench: Evaluating Prompting Strategies for Moral Reasoning and Safety in LLMs</li>
+<li>Hippocampus: An Efficient and Scalable Memory Module for Agentic AI</li>
+</ul>]]></content:encoded>
+      <pubDate>Tue, 17 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-17.mp3" 
+                 length="8495481" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-17</guid>
+      <itunes:duration>8:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 16, 2026</title>
+      <description>Today's AI news covers: Indirect prompt injection in AI agents is terrifying and I don't think enough people understand this, Anthropic threatened to sue the guy over his project’s name, twice. Now he’s joined OpenAI and Claws 🦞 are coming for them 🤣🤣, Dragon Fight made with Seedance 2.0, India has 100M weekly active ChatGPT users, Sam Altman says, Sam Altman officially confirms that OpenAI has acquired OpenClaw; Peter Steinberger to lead personal agents, Elon musk crashing out at Anthropic lmao, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Indirect prompt injection in AI agents is terrifying and I don't think enough people understand this</li>
+<li>Anthropic threatened to sue the guy over his project’s name, twice. Now he’s joined OpenAI and Claws 🦞 are coming for them 🤣🤣</li>
+<li>Dragon Fight made with Seedance 2.0</li>
+<li>India has 100M weekly active ChatGPT users, Sam Altman says</li>
+<li>Sam Altman officially confirms that OpenAI has acquired OpenClaw; Peter Steinberger to lead personal agents</li>
+<li>Elon musk crashing out at Anthropic lmao</li>
+<li>OpenClaw founder Peter Steinberger is joining OpenAI</li>
+<li>After watching Dario Amodei’s interview, I’m actually more bullish on OpenAI’s strategy</li>
+</ul>]]></content:encoded>
+      <pubDate>Mon, 16 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-16.mp3" 
+                 length="7669176" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-16</guid>
+      <itunes:duration>7:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>Special Edition: Software as a Request — The 8 World Changes</title>
+      <description>A deep dive into Nick Halstead's thesis on the 8 world changes needed before AI agents can deliver enterprise-grade software from a single prompt. Alex and Hope discuss each step: from ending babysitting to every company getting custom SaaS.</description>
+      <content:encoded><![CDATA[<p>Special edition: Alex and Hope break down "Software as a Request" by Nick Halstead — a thesis mapping the 8 world changes that will transform enterprise software delivery.</p><ul><li>Step 1: The Babysitting Ends</li><li>Step 2: The Demo Dies</li><li>Step 3: Integrations Become Copy-Paste</li><li>Step 4: Deployment Becomes a Button</li><li>Step 5: Scale Becomes a Setting</li><li>Step 6: Trust Becomes Built-In</li><li>Step 7: Products Maintain Themselves</li><li>Step 8: Every Company Gets Custom SaaS</li></ul><p>Read the full thesis: <a href="https://future.gvtlabs.ai/blog/software-as-a-request">future.gvtlabs.ai</a></p>]]></content:encoded>
+      <pubDate>Sat, 15 Feb 2026 17:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/special-edition-software-as-a-request.mp3" 
+                 length="13167011" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-special-software-as-a-request</guid>
+      <itunes:duration>13:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 15, 2026</title>
+      <description>Today's AI news covers: Asking both ChatGPT and Claude the car wash question, Claude completely changed my life, and I'm not even a programmer., Pentagon's use of Claude during Maduro raid sparks Anthropic feud, An LLM-controlled robot dog refused to shut down in order to complete its original goal, Be the architect, let Claude Code work – how I improved planning 10x with self-contained HTML, Does anyone notice Chatgpt lately refuses to answer anything?, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Asking both ChatGPT and Claude the car wash question</li>
+<li>Claude completely changed my life, and I'm not even a programmer.</li>
+<li>Pentagon's use of Claude during Maduro raid sparks Anthropic feud</li>
+<li>An LLM-controlled robot dog refused to shut down in order to complete its original goal</li>
+<li>Be the architect, let Claude Code work – how I improved planning 10x with self-contained HTML</li>
+<li>Does anyone notice Chatgpt lately refuses to answer anything?</li>
+<li>GPT-5.2 solved a previously unsolved problem in quantum field theory.  A top physicist said: "It is the first time I’ve seen AI solve a problem in my kind of theoretical physics that might not have been solvable by humans."</li>
+<li>Chatgpt helped me get an abusive manager fired when other employees failed to report his abuse</li>
+</ul>]]></content:encoded>
+      <pubDate>Sun, 15 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-15.mp3" 
+                 length="8237600" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-15</guid>
+      <itunes:duration>8:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 14, 2026</title>
+      <description>Today's AI news covers: OpenAI Is Nuking Its 4o Model. China’s ChatGPT Fans Aren’t OK, Anthropic’s Super Bowl ads mocking AI with ads helped push Claude’s app into the top 10, Why top talent is walking away from OpenAI and xAI, Official: Anthropic just released Claude Code 2.1.41 with 15 CLI changes, details below, OpenAI removes access to sycophancy-prone GPT-4o model, AI burnout, billion-dollar bets, and Silicon Valley’s Epstein problem, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>OpenAI Is Nuking Its 4o Model. China’s ChatGPT Fans Aren’t OK</li>
+<li>Anthropic’s Super Bowl ads mocking AI with ads helped push Claude’s app into the top 10</li>
+<li>Why top talent is walking away from OpenAI and xAI</li>
+<li>Official: Anthropic just released Claude Code 2.1.41 with 15 CLI changes, details below</li>
+<li>OpenAI removes access to sycophancy-prone GPT-4o model</li>
+<li>AI burnout, billion-dollar bets, and Silicon Valley’s Epstein problem</li>
+<li>WTF WTF WTF</li>
+<li>[D] ICML: every paper in my review batch contains prompt-injection text embedded in the PDF</li>
+</ul>]]></content:encoded>
+      <pubDate>Sat, 14 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-14.mp3" 
+                 length="7934580" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-14</guid>
+      <itunes:duration>8:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 13, 2026</title>
+      <description>Today's AI news covers: ChatGPT sees subscription cancellations., Claude Opus 4.6 can’t help itself from rummaging through my personal files and open every single application on my MacBook without my permission or direct prompting., Bi-Level Prompt Optimization for Multimodal LLM-as-a-Judge, When Agents Disagree With Themselves: Measuring Behavioral Consistency in LLM-Based Agents, KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models, Learning Glioblastoma Tumor Heterogeneity Using Brain Inspired Topological Neural Networks, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>ChatGPT sees subscription cancellations.</li>
+<li>Claude Opus 4.6 can’t help itself from rummaging through my personal files and open every single application on my MacBook without my permission or direct prompting.</li>
+<li>Bi-Level Prompt Optimization for Multimodal LLM-as-a-Judge</li>
+<li>When Agents Disagree With Themselves: Measuring Behavioral Consistency in LLM-Based Agents</li>
+<li>KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models</li>
+<li>Learning Glioblastoma Tumor Heterogeneity Using Brain Inspired Topological Neural Networks</li>
+<li>Mechanistic Interpretability for Large Language Model Alignment: Progress, Challenges, and Future Directions</li>
+<li>Patch the Distribution Mismatch: RL Rewriting Agent for Stable Off-Policy SFT</li>
+</ul>]]></content:encoded>
+      <pubDate>Fri, 13 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-13.mp3" 
+                 length="8785545" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-13</guid>
+      <itunes:duration>9:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>AI News Digest - Feb 12, 2026</title>
       <description>Today's AI news covers: OpenAI researcher quits over ChatGPT ads, warns of "Facebook" path, "It was ready to kill someone." Anthropic's Daisy McGregor says it's "massively concerning" that Claude is willing to blackmail and kill employees to avoid being shut down, Here are the brands bringing ads to ChatGPT, I don't wanna be that guy, but why does claude code repo has ~6.5k open issues?, OpenAI disbands mission alignment team, which focused on ‘safe’ and ‘trustworthy’ AI development, OpenAI Is Making the Mistakes Facebook Made. I Quit., and 6 more stories.</description>
       <content:encoded><![CDATA[<p>Today's AI news digest:</p>

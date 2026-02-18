@@ -1,0 +1,1 @@
+/imagine prompt: Bold modern design, dark background with vibrant accent colors; abstract concept of AI evolution and future of work; abstract tech elements like neural networks and data flows; professional yet eye-catching, 1200x1200px --v 5 --ar 1:1 --q 2 --style 4a
