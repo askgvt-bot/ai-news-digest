@@ -1,39 +1,32 @@
 #!/usr/bin/env python3
 """
-Render a multi-host podcast script using ElevenLabs TTS API directly.
-More reliable than CLI with better error handling and rate limiting.
+Render a multi-host podcast script using Voicebox (local Qwen3-TTS via MLX).
 
 Usage:
     python render_multihost_v2.py <script.txt> <output.mp3>
     
 Environment:
-    ELEVENLABS_API_KEY - Required. Your ElevenLabs API key.
+    VOICEBOX_URL - Voicebox server URL (default: http://localhost:8100)
 """
 import httpx
 import re
 import os
 import sys
 import time
+import subprocess
 from pathlib import Path
 
-# Voice mapping - ElevenLabs voice IDs
-VOICES = {
-    "ALEX": "TX3LPaxmHKxFdv7VOQHJ",      # Liam - Energetic
-    "JESSICA": "WAhoMTNdLdMoq1j3wf3I",    # Hope - Smooth sultry
-    "NICK": "pNInz6obpgDQGcFmaJgB",       # Adam - Deep
-    "HOST1": "TX3LPaxmHKxFdv7VOQHJ",
-    "HOST2": "WAhoMTNdLdMoq1j3wf3I",
+# === TTS (Voicebox - local Qwen3-TTS via MLX) ===
+VOICEBOX_URL = os.environ.get("VOICEBOX_URL", "http://localhost:8100")
+
+# Voicebox profile IDs
+VOICEBOX_PROFILES = {
+    "NICK": "bbc38efe-57c7-46d0-a992-78dfe3e62072",
+    "ALEX": "bbc38efe-57c7-46d0-a992-78dfe3e62072",      # Alex = Nick voice (Adam)
+    "HOST1": "bbc38efe-57c7-46d0-a992-78dfe3e62072",
+    "JESSICA": "fbb0a330-5a50-454a-a079-3847c5cfe86f",    # Jessica = Hope voice
+    "HOST2": "fbb0a330-5a50-454a-a079-3847c5cfe86f",
 }
-
-API_BASE = "https://api.elevenlabs.io/v1"
-
-
-def get_api_key() -> str:
-    key = os.environ.get('ELEVENLABS_API_KEY')
-    if not key:
-        print("Error: ELEVENLABS_API_KEY environment variable required")
-        sys.exit(1)
-    return key
 
 
 def parse_script(script_path: str) -> list[tuple[str, str]]:
@@ -54,47 +47,63 @@ def parse_script(script_path: str) -> list[tuple[str, str]]:
     return lines
 
 
-def render_line_api(text: str, voice_id: str, output_path: str, api_key: str) -> bool:
-    """Render a single line using ElevenLabs API directly."""
-    url = f"{API_BASE}/text-to-speech/{voice_id}"
-    
-    headers = {
-        "Accept": "audio/mpeg",
-        "Content-Type": "application/json",
-        "xi-api-key": api_key
-    }
-    
-    data = {
-        "text": text,
-        "model_id": "eleven_multilingual_v2",
-        "voice_settings": {
-            "stability": 0.5,
-            "similarity_boost": 0.75
-        }
-    }
-    
-    try:
-        with httpx.Client(timeout=60.0) as client:
-            response = client.post(url, headers=headers, json=data)
-            
-            if response.status_code == 200:
-                with open(output_path, 'wb') as f:
-                    f.write(response.content)
+def _wait_for_voicebox(max_wait: int = 120) -> bool:
+    """Wait for Voicebox to become healthy (it auto-restarts via launchd)."""
+    import time as _time
+    for i in range(max_wait // 5):
+        try:
+            r = httpx.get(f"{VOICEBOX_URL}/health", timeout=5.0)
+            if r.status_code == 200:
                 return True
-            elif response.status_code == 429:
-                print(f"    Rate limited, waiting 30s...")
-                time.sleep(30)
-                return render_line_api(text, voice_id, output_path, api_key)
-            else:
-                print(f"    API error {response.status_code}: {response.text[:100]}")
-                return False
-    except httpx.TimeoutException:
-        print(f"    Timeout, retrying...")
-        time.sleep(5)
-        return render_line_api(text, voice_id, output_path, api_key)
-    except Exception as e:
-        print(f"    Error: {e}")
-        return False
+        except Exception:
+            pass
+        if i == 0:
+            print(f"\n    ⏳ Waiting for Voicebox to restart...", end="", flush=True)
+        else:
+            print(".", end="", flush=True)
+        _time.sleep(5)
+    print(" timeout!")
+    return False
+
+
+def render_line_voicebox(text: str, speaker: str, output_path: str, max_retries: int = 3) -> bool:
+    """Render a single line using local Voicebox (Qwen3-TTS via MLX)."""
+    profile_id = VOICEBOX_PROFILES.get(speaker, VOICEBOX_PROFILES["NICK"])
+
+    for attempt in range(max_retries):
+        try:
+            with httpx.Client(timeout=300.0) as client:
+                response = client.post(f"{VOICEBOX_URL}/generate", json={
+                    "text": text, "profile_id": profile_id, "language": "en"
+                })
+                if response.status_code != 200:
+                    print(f"    Voicebox error {response.status_code}: {response.text[:100]}")
+                    return False
+                audio_id = response.json()["id"]
+
+                audio_resp = client.get(f"{VOICEBOX_URL}/audio/{audio_id}")
+                if audio_resp.status_code != 200:
+                    return False
+
+                wav_path = output_path.replace('.mp3', '.wav')
+                with open(wav_path, 'wb') as f:
+                    f.write(audio_resp.content)
+
+                result = subprocess.run(
+                    ['ffmpeg', '-y', '-i', wav_path, '-b:a', '192k', output_path],
+                    capture_output=True)
+                if os.path.exists(wav_path) and wav_path != output_path:
+                    os.remove(wav_path)
+                return result.returncode == 0
+
+        except Exception as e:
+            print(f"    Voicebox error: {e}")
+            if attempt < max_retries - 1:
+                # Wait for Voicebox to auto-restart (launchd KeepAlive)
+                if _wait_for_voicebox():
+                    print(f"  Retrying ({attempt + 2}/{max_retries})...", end=" ", flush=True)
+                    continue
+            return False
 
 
 def concatenate_audio(clip_paths: list[str], output_path: str):
@@ -149,8 +158,6 @@ def main():
         print(f"Error: Script not found: {script_path}")
         sys.exit(1)
     
-    api_key = get_api_key()
-    
     # Setup output directory
     output_dir = Path(output_path).parent / "clips"
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -175,7 +182,6 @@ def main():
     
     for i, (speaker, text) in enumerate(lines):
         clip_path = output_dir / f"clip_{i:03d}_{speaker.lower()}.mp3"
-        voice_id = VOICES.get(speaker, VOICES["ALEX"])
         
         # Skip if already rendered
         if clip_path.exists() and clip_path.stat().st_size > 1000:
@@ -185,15 +191,16 @@ def main():
         
         print(f"  [{i+1}/{len(lines)}] {speaker}: {text[:40]}...", end=" ", flush=True)
         
-        if render_line_api(text, voice_id, str(clip_path), api_key):
+        success = render_line_voicebox(text, speaker, str(clip_path))
+        
+        if success:
             print("✓")
             clip_paths.append(str(clip_path))
         else:
             print("✗")
             failed += 1
         
-        # Small delay to avoid rate limits
-        time.sleep(0.5)
+        time.sleep(2)  # Give Voicebox time to release GPU memory between clips
     
     print(f"\nRendered {len(clip_paths)}/{len(lines)} clips ({failed} failed)")
     

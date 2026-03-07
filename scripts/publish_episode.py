@@ -93,13 +93,19 @@ def generate_description(stories: list[dict]) -> tuple[str, str]:
 
 
 def build_rss_item(date_str: str, mp3_url: str, file_size: int,
-                   duration: str, description: str, html_desc: str) -> str:
+                   duration: str, description: str, html_desc: str,
+                   artwork_url: str = None) -> str:
     """Build an RSS <item> XML block."""
     dt = datetime.strptime(date_str, "%Y-%m-%d")
     pub_date = formatdate(mktime(dt.timetuple()), usegmt=True)
     
     # Format nice title
     title = f"AI News Digest - {dt.strftime('%b %d, %Y')}"
+    
+    artwork_tag = ''
+    if artwork_url:
+        artwork_tag = f'\n      <itunes:image href="{artwork_url}"/>'
+
     
     return f"""    <item>
       <title>{title}</title>
@@ -112,7 +118,7 @@ def build_rss_item(date_str: str, mp3_url: str, file_size: int,
       <guid isPermaLink="false">gvt-ai-podcast-{date_str}</guid>
       <itunes:duration>{duration}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episodeType>full</itunes:episodeType>{artwork_tag}
     </item>"""
 
 

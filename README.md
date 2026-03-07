@@ -6,7 +6,7 @@ A multi-host AI podcast generator that creates natural-sounding conversations fr
 
 - **Multi-host format**: Two (or more) AI hosts discuss the news naturally
 - **Natural conversation**: Back-and-forth banter, reactions, jokes, and different perspectives
-- **ElevenLabs TTS**: High-quality voice synthesis with distinct voices per host
+- **Voicebox TTS**: Local voice synthesis with distinct voices per host
 - **Automated pipeline**: News aggregation → Script generation → Multi-voice rendering → Final podcast
 
 ## How It Works
@@ -16,7 +16,7 @@ A multi-host AI podcast generator that creates natural-sounding conversations fr
    ↓
 2. Conversation Script Generation (LLM)
    ↓
-3. Multi-Voice Rendering (ElevenLabs)
+3. Multi-Voice Rendering (Voicebox)
    ↓
 4. Audio Stitching (ffmpeg)
    ↓
@@ -28,9 +28,9 @@ A multi-host AI podcast generator that creates natural-sounding conversations fr
 ### Prerequisites
 
 - Python 3.11+
-- [sag](https://github.com/steipete/sag) - ElevenLabs TTS CLI
+- [sag](https://github.com/steipete/sag) - Voicebox TTS CLI
 - ffmpeg
-- ElevenLabs API key
+- Voicebox API key
 
 ### Installation
 
@@ -51,13 +51,13 @@ pip install -r requirements.txt
 
 2. Render the multi-host podcast:
 ```bash
-export ELEVENLABS_API_KEY="your-api-key"
+export # Voicebox runs locally on port 8100 - no API key needed
 python scripts/render_multihost.py episodes/script.txt episodes/output.mp3
 ```
 
 ### Voice Configuration
 
-Default voices (ElevenLabs premade):
+Default voices (Voicebox premade):
 - **ALEX**: Liam - Energetic, Social Media Creator
 - **JESSICA**: Jessica - Playful, Bright, Warm
 
@@ -113,6 +113,6 @@ MIT
 ## Credits
 
 Built with:
-- [ElevenLabs](https://elevenlabs.io/) - AI voice synthesis
-- [sag](https://github.com/steipete/sag) - ElevenLabs CLI
+- [Voicebox](https://voicebox.io/) - AI voice synthesis
+- [sag](https://github.com/steipete/sag) - Voicebox CLI
 - [Brave Search](https://brave.com/search/api/) - News aggregation

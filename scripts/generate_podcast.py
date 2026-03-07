@@ -303,21 +303,13 @@ Current script:
 
 
 def render_audio(script_path: str, output_path: str) -> bool:
-    """Render script to audio using render_multihost.py."""
-    api_key = os.environ.get("ELEVENLABS_API_KEY")
-    if not api_key:
-        print("❌ ELEVENLABS_API_KEY not set!")
-        return False
-    
+    """Render script to audio using Voicebox (local Qwen3-TTS)."""
     cmd = [
-        "python3", str(Path(__file__).parent / "render_multihost.py"),
-        script_path, output_path, "--resume"
+        "python3", str(Path(__file__).parent / "render_multihost_v2.py"),
+        script_path, output_path,
     ]
     
-    env = os.environ.copy()
-    env["ELEVENLABS_API_KEY"] = api_key
-    
-    result = subprocess.run(cmd, env=env)
+    result = subprocess.run(cmd)
     return result.returncode == 0
 
 

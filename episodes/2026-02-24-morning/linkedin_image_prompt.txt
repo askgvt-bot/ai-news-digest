@@ -1,0 +1,1 @@
+/imagine prompt: LinkedIn post image, 1200x1200px, bold clean modern design, dark background with vibrant accent colors, abstract and conceptual, professional yet eye-catching, featuring abstract tech elements, neural networks, data flows, no text, visually representing AI complexity and evaluation, Gemini image generation --v 5 --q 2

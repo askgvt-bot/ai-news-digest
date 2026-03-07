@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Anthropic did the absolute right thing by sending OpenClaw a cease &amp; desist and allowing Sam Altman to hire the developer",
+    "summary": "Anthropic will never have ChatGPT's first-mover consumer moment--800 million weekly users is an insurmountable head start. But enterprise is a different game. Enterprise buyers don't choose the most popular option. They choose the most trusted one.\n\nAnthropic now commands roughly 40% of enterprise AI spending--nearly double OpenAI's share. Eight of the Fortune 10 are Claude customers.\n\nWithin weeks of going viral, OpenClaw became a documented security disaster:\n\n\\- Cisco's security team called i",
+    "source": "Reddit r/ClaudeAI",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1r99wg1/anthropic_did_the_absolute_right_thing_by_sending/",
+    "published_at": "2026-02-19T20:09:45",
+    "score": 0.9
+  },
+  {
+    "title": "Fail-Closed Alignment for Large Language Models",
+    "summary": "arXiv:2602.16977v1 Announce Type: new \nAbstract: We identify a structural weakness in current large language model (LLM) alignment: modern refusal mechanisms are fail-open. While existing approaches encode refusal behaviors across multiple latent features, suppressing a single dominant feature$-$via prompt-based jailbreaks$-$can cause alignment to collapse, leading to unsafe generation. Motivated by this, we propose fail-closed alignment as a design principle for robust LLM safety: refusal mecha",
+    "source": "arXiv cs.LG",
+    "url": "https://arxiv.org/abs/2602.16977",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.89
+  },
+  {
+    "title": "The Emergence of Lab-Driven Alignment Signatures: A Psychometric Framework for Auditing Latent Bias and Compounding Risk in Generative AI",
+    "summary": "arXiv:2602.17127v1 Announce Type: new \nAbstract: As Large Language Models (LLMs) transition from standalone chat interfaces to foundational reasoning layers in multi-agent systems and recursive evaluation loops (LLM-as-a-judge), the detection of durable, provider-level behavioral signatures becomes a critical requirement for safety and governance. Traditional benchmarks measure transient task accuracy but fail to capture stable, latent response policies -- the ``prevailing mindsets'' embedded du",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.17127",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.89
+  },
+  {
+    "title": "Artificial Intelligence: Read latest news updates on AI technology | The Indian Express",
+    "summary": "Artificial Intelligence: Read latest updates on AI like Google AI, ChatGPT, Google Lamda, Bard chatbot and more along with latest news as AI technology advances and makes new progress. All get detailed articles on AI related queries like what is AI, types of artificial intelligence, its applications and future.",
+    "source": "Brave Search",
+    "url": "https://indianexpress.com/section/technology/artificial-intelligence/",
+    "published_at": "2026-02-20T08:51:31.802693",
+    "score": 0.86
+  },
+  {
+    "title": "Dynamic System Instructions and Tool Exposure for Efficient Agentic LLMs",
+    "summary": "arXiv:2602.17046v1 Announce Type: new \nAbstract: Large Language Model (LLM) agents often run for many steps while re-ingesting long system instructions and large tool catalogs each turn. This increases cost, agent derailment probability, latency, and tool-selection errors. We propose Instruction-Tool Retrieval (ITR), a RAG variant that retrieves, per step, only the minimal system-prompt fragments and the smallest necessary subset of tools. ITR composes a dynamic runtime system prompt and exposes",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.17046",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "Claim Automation using Large Language Model",
+    "summary": "arXiv:2602.16836v1 Announce Type: new \nAbstract: While Large Language Models (LLMs) have achieved strong performance on general-purpose language tasks, their deployment in regulated and data-sensitive domains, including insurance, remains limited. Leveraging millions of historical warranty claims, we propose a locally deployed governance-aware language modeling component that generates structured corrective-action recommendations from unstructured claim narratives. We fine-tune pretrained LLMs u",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.16836",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.86
+  },
+  {
+    "title": "Hmm, I wonder why they removed 4o?",
+    "summary": "Absolute insanity over at r/ChatGPTcomplaints If you can\u2019t understand why OpenAI wanted to distance themselves from this type of user you must be as insane as Jane\u2019s baby daddy.",
+    "source": "Reddit r/OpenAI",
+    "url": "https://i.redd.it/p8t7lv6m6lkg1.jpeg",
+    "published_at": "2026-02-20T05:36:22",
+    "score": 0.845
+  },
+  {
+    "title": "OpenAI's Altman says world 'urgently' needs AI regulation | National | news-shield.com",
+    "summary": "Sam Altman, head of ChatGPT maker OpenAI, told a global artificial intelligence conference on Thursday that the world &quot;urgently&quot; needs to regulate the fast-evolving technology. An organisation could be set up to coordinate these efforts, similar to the International Atomic Energy Agency (IAEA), he said. Altman is one of a host of top tech CEOs in New Delhi for the AI Impact Summit, the fourth annual global meeting on how to handle advanced computing power.",
+    "source": "Brave Search",
+    "url": "https://www.news-shield.com/news/national/article_9e2e1139-c09a-584e-987f-722528c2ce42.html",
+    "published_at": "2026-02-20T06:51:43.669207",
+    "score": 0.835
+  },
+  {
+    "title": "IndicJR: A Judge-Free Benchmark of Jailbreak Robustness in South Asian Languages",
+    "summary": "arXiv:2602.16832v1 Announce Type: new \nAbstract: Safety alignment of large language models (LLMs) is mostly evaluated in English and contract-bound, leaving multilingual vulnerabilities understudied. We introduce \\textbf{Indic Jailbreak Robustness (IJR)}, a judge-free benchmark for adversarial safety across 12 Indic and South Asian languages (2.1 Billion speakers), covering 45216 prompts in JSON (contract-bound) and Free (naturalistic) tracks.\n  IJR reveals three patterns. (1) Contracts inflate ",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.16832",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.83
+  },
+  {
+    "title": "Narrow fine-tuning erodes safety alignment in vision-language agents",
+    "summary": "arXiv:2602.16931v1 Announce Type: new \nAbstract: Lifelong multimodal agents must continuously adapt to new tasks through post-training, but this creates fundamental tension between acquiring capabilities and preserving safety alignment. We demonstrate that fine-tuning aligned vision-language models on narrow-domain harmful datasets induces severe emergent misalignment that generalizes broadly across unrelated tasks and modalities. Through experiments on Gemma3-4B, we show that misalignment scale",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.16931",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.83
+  },
+  {
+    "title": "LLM4Cov: Execution-Aware Agentic Learning for High-coverage Testbench Generation",
+    "summary": "arXiv:2602.16953v1 Announce Type: new \nAbstract: Execution-aware LLM agents offer a promising paradigm for learning from tool feedback, but such feedback is often expensive and slow to obtain, making online reinforcement learning (RL) impractical. High-coverage hardware verification exemplifies this challenge due to its reliance on industrial simulators and non-differentiable execution signals. We propose LLM4Cov, an offline agent-learning framework that models verification as memoryless state t",
+    "source": "arXiv cs.AI",
+    "url": "https://arxiv.org/abs/2602.16953",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.83
+  },
+  {
+    "title": "Small LLMs for Medical NLP: a Systematic Analysis of Few-Shot, Constraint Decoding, Fine-Tuning and Continual Pre-Training in Italian",
+    "summary": "arXiv:2602.17475v1 Announce Type: new \nAbstract: Large Language Models (LLMs) consistently excel in diverse medical Natural Language Processing (NLP) tasks, yet their substantial computational requirements often limit deployment in real-world healthcare settings. In this work, we investigate whether \"small\" LLMs (around one billion parameters) can effectively perform medical tasks while maintaining competitive accuracy. We evaluate models from three major families-Llama-3, Gemma-3, and Qwen3-acr",
+    "source": "arXiv cs.CL",
+    "url": "https://arxiv.org/abs/2602.17475",
+    "published_at": "2026-02-20T00:00:00-05:00",
+    "score": 0.83
+  }
+]

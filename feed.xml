@@ -31,6 +31,343 @@
     </image>
 
     <item>
+      <title>AI News Digest - Mar 06, 2026</title>
+      <description>Today's AI news covers: VISA: Value Injection via Shielded Adaptation for Personalized LLM Alignment, Do Mixed-Vendor Multi-Agent LLMs Improve Clinical Diagnosis?, OpenAI Had Banned Military Use. The Pentagon Tested Its Models Through Microsoft Anyway, OpenAI releases GPT-5.4 model on ChatGPT and Codex, Why did the US Government Replace Anthropic with OpenAI? | AI Magazine, Towards automated data analysis: A guided framework for LLM-based risk estimation, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>VISA: Value Injection via Shielded Adaptation for Personalized LLM Alignment</li>
+<li>Do Mixed-Vendor Multi-Agent LLMs Improve Clinical Diagnosis?</li>
+<li>OpenAI Had Banned Military Use. The Pentagon Tested Its Models Through Microsoft Anyway</li>
+<li>OpenAI releases GPT-5.4 model on ChatGPT and Codex</li>
+<li>Why did the US Government Replace Anthropic with OpenAI? | AI Magazine</li>
+<li>Towards automated data analysis: A guided framework for LLM-based risk estimation</li>
+<li>CONE: Embeddings for Complex Numerical Data Preserving Unit and Variable Semantics</li>
+<li>Design Behaviour Codes (DBCs): A Taxonomy-Driven Layered Governance Benchmark for Large Language Models</li>
+</ul>]]></content:encoded>
+      <pubDate>Fri, 06 Mar 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-03-06.mp3" 
+                 length="8623532" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-03-06</guid>
+      <itunes:duration>8:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Mar 05, 2026</title>
+      <description>Today's AI news covers: Fragile Thoughts: How Large Language Models Handle Chain-of-Thought Perturbations, ChatGPT uninstalls now up 563%, Claude’s Memory Updated by Anthropic To Attract ChatGPT & Gemini Users - AOL, AI4S-SDS: A Neuro-Symbolic Solvent Design System via Sparse MCTS and Differentiable Physics Alignment, TATRA: Training-Free Instance-Adaptive Prompting Through Rephrasing and Aggregation, Controllable and explainable personality sliders for LLMs at inference time, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Fragile Thoughts: How Large Language Models Handle Chain-of-Thought Perturbations</li>
+<li>ChatGPT uninstalls now up 563%</li>
+<li>Claude’s Memory Updated by Anthropic To Attract ChatGPT & Gemini Users - AOL</li>
+<li>AI4S-SDS: A Neuro-Symbolic Solvent Design System via Sparse MCTS and Differentiable Physics Alignment</li>
+<li>TATRA: Training-Free Instance-Adaptive Prompting Through Rephrasing and Aggregation</li>
+<li>Controllable and explainable personality sliders for LLMs at inference time</li>
+<li>Retcon -- a Prompt-Based Technique for Precise Control of LLMs in Conversations</li>
+<li>It's still growing: 2,5M people have stopped using ChatGPT</li>
+</ul>]]></content:encoded>
+      <pubDate>Thu, 05 Mar 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-03-05.mp3" 
+                 length="8562092" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-03-05</guid>
+      <itunes:duration>8:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Mar 04, 2026</title>
+      <description>Today's AI news covers: OpenAI loses 1.5 million subscribers in less than 48 hours after CEO Sam Altman says yes to the deal that Anthropic rejected, OpenAI's post-training lead leaves and joins Anthropic: he helped ship GPT-5, 5.1, 5.2, 5.3-Codex, o3 and o1 and will return to hands-on RL research at Anthropic, Anthropic Tries to Win Users From ChatGPT With Memory Feature - Bloomberg, OpenAI launches GPT-5.3 Instant, says ChatGPT hallucinations drop by 27% | Artificial Intelligence News - News9live, Agentic AI-based Coverage Closure for Formal Verification, Anthropic Claude down today: Is it linked to the quit ChatGPT campaign? - Technology News | The Financial Express, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>OpenAI loses 1.5 million subscribers in less than 48 hours after CEO Sam Altman says yes to the deal that Anthropic rejected</li>
+<li>OpenAI's post-training lead leaves and joins Anthropic: he helped ship GPT-5, 5.1, 5.2, 5.3-Codex, o3 and o1 and will return to hands-on RL research at Anthropic</li>
+<li>Anthropic Tries to Win Users From ChatGPT With Memory Feature - Bloomberg</li>
+<li>OpenAI launches GPT-5.3 Instant, says ChatGPT hallucinations drop by 27% | Artificial Intelligence News - News9live</li>
+<li>Agentic AI-based Coverage Closure for Formal Verification</li>
+<li>Anthropic Claude down today: Is it linked to the quit ChatGPT campaign? - Technology News | The Financial Express</li>
+<li>The Anthropic-OpenAI Fight Could Usher in a New Era: Chatbot Monogamy - Business Insider</li>
+<li>OpenAI VP for Research for post-training defects to Anthropic</li>
+</ul>]]></content:encoded>
+      <pubDate>Wed, 04 Mar 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-03-04.mp3" 
+                 length="9804716" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-03-04</guid>
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Mar 03, 2026</title>
+      <description>Today's AI news covers: Anthropic upgrades Claude’s memory to attract AI switchers, Inception Labs says its diffusion LLM is 10x faster than Claude, ChatGPT, Gemini, r/ArtificialInteligence on Reddit: From “Google It” to “Ask ChatGPT”: The Shift No One Saw Coming. Has Google Already Lost the Branding Battle in AI?, MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains, Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment, LIDS: LLM Summary Inference Under the Layered Lens, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Anthropic upgrades Claude’s memory to attract AI switchers</li>
+<li>Inception Labs says its diffusion LLM is 10x faster than Claude, ChatGPT, Gemini</li>
+<li>r/ArtificialInteligence on Reddit: From “Google It” to “Ask ChatGPT”: The Shift No One Saw Coming. Has Google Already Lost the Branding Battle in AI?</li>
+<li>MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains</li>
+<li>Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment</li>
+<li>LIDS: LLM Summary Inference Under the Layered Lens</li>
+<li>DRIV-EX: Counterfactual Explanations for Driving LLMs</li>
+<li>Conformal Prediction for Risk-Controlled Medical Entity Extraction Across Clinical Domains</li>
+</ul>]]></content:encoded>
+      <pubDate>Tue, 03 Mar 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-03-03.mp3" 
+                 length="8736044" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-03-03</guid>
+      <itunes:duration>9:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Mar 02, 2026</title>
+      <description>Today's AI news covers: r/technology on Reddit: 'No ethics at all': the 'cancel ChatGPT' trend is growing after OpenAI signs a deal with the US military, PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents, From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems, The Auton Agentic AI Framework, Reasoning-Driven Multimodal LLM for Domain Generalization, Terminology Rarity Predicts Catastrophic Failure in LLM Translation of Low-Resource Ancient Languages: Evidence from Ancient Greek, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>r/technology on Reddit: 'No ethics at all': the 'cancel ChatGPT' trend is growing after OpenAI signs a deal with the US military</li>
+<li>PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents</li>
+<li>From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems</li>
+<li>The Auton Agentic AI Framework</li>
+<li>Reasoning-Driven Multimodal LLM for Domain Generalization</li>
+<li>Terminology Rarity Predicts Catastrophic Failure in LLM Translation of Low-Resource Ancient Languages: Evidence from Ancient Greek</li>
+<li>ArgLLM-App: An Interactive System for Argumentative Reasoning with Large Language Models</li>
+<li>These dudes are gonna run once they see Claude Code limits 💀</li>
+</ul>]]></content:encoded>
+      <pubDate>Mon, 02 Mar 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-03-02.mp3" 
+                 length="8060204" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-03-02</guid>
+      <itunes:duration>8:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+          <itunes:image href="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/artwork/episode-2026-03-02.png"/>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 26, 2026</title>
+      <description>Today's AI news covers: Please Anthropic, make a family plan, Structured Prompt Language: Declarative Context Management for LLMs, A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives, Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment, Understanding Artificial Theory of Mind: Perturbed Tasks and Reasoning in Large Language Models, Reasoning-Based Personalized Generation for Users with Sparse Data, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Please Anthropic, make a family plan</li>
+<li>Structured Prompt Language: Declarative Context Management for LLMs</li>
+<li>A Hierarchical Multi-Agent System for Autonomous Discovery in Geoscientific Data Archives</li>
+<li>Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment</li>
+<li>Understanding Artificial Theory of Mind: Perturbed Tasks and Reasoning in Large Language Models</li>
+<li>Reasoning-Based Personalized Generation for Users with Sparse Data</li>
+<li>Measuring Pragmatic Influence in Large Language Model Instructions</li>
+<li>Budget-Aware Agentic Routing via Boundary-Guided Training</li>
+</ul>]]></content:encoded>
+      <pubDate>Thu, 26 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-26.mp3" 
+                 length="9853484" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-26</guid>
+      <itunes:duration>10:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 25, 2026</title>
+      <description>Today's AI news covers: Anthropic pushes Claude into Excel and PowerPoint, escalating AI battle with Microsoft and OpenAI, Anthropic Links AI Agent With Tools for Investment Banking, HR - Bloomberg, Insufferable chat GPT., PromptCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding, Architecting AgentOS: From Token-Level Context to Emergent System-Level Intelligence, There's something seriously wrong with GPT 5.2 in ChatGPT, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Anthropic pushes Claude into Excel and PowerPoint, escalating AI battle with Microsoft and OpenAI</li>
+<li>Anthropic Links AI Agent With Tools for Investment Banking, HR - Bloomberg</li>
+<li>Insufferable chat GPT.</li>
+<li>PromptCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding</li>
+<li>Architecting AgentOS: From Token-Level Context to Emergent System-Level Intelligence</li>
+<li>There's something seriously wrong with GPT 5.2 in ChatGPT</li>
+<li>Is OpenAI Down? Check ChatGPT & API Status | PinusX</li>
+<li>OpenAI Might Soon Introduce $100/Month ChatGPT Pro Lite Subscription Plan ~ My Mobile India</li>
+</ul>]]></content:encoded>
+      <pubDate>Wed, 25 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-25.mp3" 
+                 length="9890732" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-25</guid>
+      <itunes:duration>10:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 24, 2026</title>
+      <description>Today's AI news covers: r/OpenAI on Reddit: The process behind your prompts, and why some people HATE GPT-5.2, Early Evidence of Vibe-Proving with Consumer LLMs: A Case Study on Spectral Region Characterization with ChatGPT-5.2 (Thinking), Astra: Activation-Space Tail-Eigenvector Low-Rank Adaptation of Large Language Models, MagicAgent: Towards Generalized Agent Planning, Facet-Level Persona Control by Trait-Activated Routing with Contrastive SAE for Role-Playing LLMs, DeepInnovator: Triggering the Innovative Capabilities of LLMs, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>r/OpenAI on Reddit: The process behind your prompts, and why some people HATE GPT-5.2</li>
+<li>Early Evidence of Vibe-Proving with Consumer LLMs: A Case Study on Spectral Region Characterization with ChatGPT-5.2 (Thinking)</li>
+<li>Astra: Activation-Space Tail-Eigenvector Low-Rank Adaptation of Large Language Models</li>
+<li>MagicAgent: Towards Generalized Agent Planning</li>
+<li>Facet-Level Persona Control by Trait-Activated Routing with Contrastive SAE for Role-Playing LLMs</li>
+<li>DeepInnovator: Triggering the Innovative Capabilities of LLMs</li>
+<li>Whisper: Courtside Edition Enhancing ASR Performance Through LLM-Driven Context Generation</li>
+<li>Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations</li>
+</ul>]]></content:encoded>
+      <pubDate>Tue, 24 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-24.mp3" 
+                 length="8045996" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-24</guid>
+      <itunes:duration>8:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 23, 2026</title>
+      <description>Today's AI news covers: Feels like magic. A local gpt-oss 20B is capable of agentic work, Pimp My LLM: Leveraging Variability Modeling to Tune Inference Hyperparameters, Agentic Adversarial QA for Improving Domain-Specific LLMs, CodeScaler: Scaling Code LLM Training and Test-Time Inference via Execution-Free Reward Models, Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-tuning, Click it or Leave it: Detecting and Spoiling Clickbait with Informativeness Measures and Large Language Models, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Feels like magic. A local gpt-oss 20B is capable of agentic work</li>
+<li>Pimp My LLM: Leveraging Variability Modeling to Tune Inference Hyperparameters</li>
+<li>Agentic Adversarial QA for Improving Domain-Specific LLMs</li>
+<li>CodeScaler: Scaling Code LLM Training and Test-Time Inference via Execution-Free Reward Models</li>
+<li>Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-tuning</li>
+<li>Click it or Leave it: Detecting and Spoiling Clickbait with Informativeness Measures and Large Language Models</li>
+<li>New AI Malware 'PromptSpy' Uses Google’s Gemini For Android Attacks</li>
+<li>A top Anthropic engineer warns AI agents will transform every computer-based job in America — and it will be 'painful'</li>
+</ul>]]></content:encoded>
+      <pubDate>Mon, 23 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-23.mp3" 
+                 length="6420524" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-23</guid>
+      <itunes:duration>6:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 22, 2026</title>
+      <description>Today's AI news covers: Anthropic shipped Claude Cowork with a known security flaw — then gave it to millions anyway, What is Anthropic's new AI tool, Claude Code Security, that wiped off billions from cybersecurity stocks in one night - The Times of India, OpenAI adds $111 billion to its cash burn forecast as AI costs spiral beyond projections - AI General - Gnoppix Forum, I got tired of managing 10+ terminal tabs for my Claude sessions, so I built agent-view, Chaos, confusion and $200 billion dreams: What I saw at India’s AI summit, Anthropic Launches Claude Code Security, Shaking up Cybersecurity Stocks – Bitcoin News, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Anthropic shipped Claude Cowork with a known security flaw — then gave it to millions anyway</li>
+<li>What is Anthropic's new AI tool, Claude Code Security, that wiped off billions from cybersecurity stocks in one night - The Times of India</li>
+<li>OpenAI adds $111 billion to its cash burn forecast as AI costs spiral beyond projections - AI General - Gnoppix Forum</li>
+<li>I got tired of managing 10+ terminal tabs for my Claude sessions, so I built agent-view</li>
+<li>Chaos, confusion and $200 billion dreams: What I saw at India’s AI summit</li>
+<li>Anthropic Launches Claude Code Security, Shaking up Cybersecurity Stocks – Bitcoin News</li>
+<li>Cybersecurity stocks drop after Anthropic debuts Claude Code Security - SiliconANGLE</li>
+<li>Suspect in Tumbler Ridge school shooting described violent scenarios to ChatGPT</li>
+</ul>]]></content:encoded>
+      <pubDate>Sun, 22 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-22.mp3" 
+                 length="7784876" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-22</guid>
+      <itunes:duration>8:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 21, 2026</title>
+      <description>Today's AI news covers: Google Gemini Pro 3.1: Alphabet Updates Its Benchmark AI, Analysis Says It Undercuts OpenAI's ChatGPT, Anthropic's Claude On Cost, Nvidia reportedly set to invest $30 billion in OpenAI - AI General - Gnoppix Forum, Prompt injection works at Walmart, US Government Leveraged Anthropic's Claude AI Model In Military Operation Against Venezuela | Crowdfund Insider, India Leads Global ChatGPT Use For Coding, Data Analysis: OpenAI, OpenAI&#8217;s first ChatGPT gadget could be a smart speaker with a camera, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Google Gemini Pro 3.1: Alphabet Updates Its Benchmark AI, Analysis Says It Undercuts OpenAI's ChatGPT, Anthropic's Claude On Cost</li>
+<li>Nvidia reportedly set to invest $30 billion in OpenAI - AI General - Gnoppix Forum</li>
+<li>Prompt injection works at Walmart</li>
+<li>US Government Leveraged Anthropic's Claude AI Model In Military Operation Against Venezuela | Crowdfund Insider</li>
+<li>India Leads Global ChatGPT Use For Coding, Data Analysis: OpenAI</li>
+<li>OpenAI&#8217;s first ChatGPT gadget could be a smart speaker with a camera</li>
+<li>I found ChatGPT Plus with 5.2 occasionally so stupid it gave me pause, lately more often. I dropped subscription, moved to Claude and was amazed how smart it was. Then realised I’m hitting ceiling after 10 minutes. Back to OpenAI. F*cking hell.</li>
+<li>HYDRA: Cut Claude API costs 99.7% by routing background agent tasks to cheap models with automatic quality-gate escalation</li>
+</ul>]]></content:encoded>
+      <pubDate>Sat, 21 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-21.mp3" 
+                 length="9483692" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-21</guid>
+      <itunes:duration>9:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 20, 2026</title>
+      <description>Today's AI news covers: Anthropic did the absolute right thing by sending OpenClaw a cease &amp; desist and allowing Sam Altman to hire the developer, Fail-Closed Alignment for Large Language Models, The Emergence of Lab-Driven Alignment Signatures: A Psychometric Framework for Auditing Latent Bias and Compounding Risk in Generative AI, Artificial Intelligence: Read latest news updates on AI technology | The Indian Express, Dynamic System Instructions and Tool Exposure for Efficient Agentic LLMs, Claim Automation using Large Language Model, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Anthropic did the absolute right thing by sending OpenClaw a cease &amp; desist and allowing Sam Altman to hire the developer</li>
+<li>Fail-Closed Alignment for Large Language Models</li>
+<li>The Emergence of Lab-Driven Alignment Signatures: A Psychometric Framework for Auditing Latent Bias and Compounding Risk in Generative AI</li>
+<li>Artificial Intelligence: Read latest news updates on AI technology | The Indian Express</li>
+<li>Dynamic System Instructions and Tool Exposure for Efficient Agentic LLMs</li>
+<li>Claim Automation using Large Language Model</li>
+<li>Hmm, I wonder why they removed 4o?</li>
+<li>OpenAI's Altman says world 'urgently' needs AI regulation | National | news-shield.com</li>
+</ul>]]></content:encoded>
+      <pubDate>Fri, 20 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-20.mp3" 
+                 length="5268524" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-20</guid>
+      <itunes:duration>5:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 19, 2026</title>
+      <description>Today's AI news covers: Evidence for Daily and Weekly Periodic Variability in GPT-4o Performance, P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA, Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach, OpenAI deepens India push with Pine Labs fintech partnership, ChatGPT vs gemini💀, Update from Anthropic regarding the Agent SDK., and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Evidence for Daily and Weekly Periodic Variability in GPT-4o Performance</li>
+<li>P-RAG: Prompt-Enhanced Parametric RAG with LoRA and Selective CoT for Biomedical and Multi-Hop QA</li>
+<li>Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach</li>
+<li>OpenAI deepens India push with Pine Labs fintech partnership</li>
+<li>ChatGPT vs gemini💀</li>
+<li>Update from Anthropic regarding the Agent SDK.</li>
+<li>Do the people building the AI chatbot Claude understand what they've created?</li>
+<li>OpenAI uses your data for spying on everyone and everything.</li>
+</ul>]]></content:encoded>
+      <pubDate>Thu, 19 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-19.mp3" 
+                 length="8252229" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-19</guid>
+      <itunes:duration>8:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
+      <title>AI News Digest - Feb 18, 2026</title>
+      <description>Today's AI news covers: Closing the Distribution Gap in Adversarial Training for LLMs, AIC CTU@AVerImaTeC: dual-retriever RAG for image-text fact checking, Making Large Language Models Speak Tulu: Structured Prompting for an Extremely Low-Resource Language, I actually hate ChatGPT now, #Keep4o: Why OpenAI’s decision to remove GPT 4o is sparking outrage online?, Discovering Implicit Large Language Model Alignment Objectives, and 6 more stories.</description>
+      <content:encoded><![CDATA[<p>Today's AI news digest:</p>
+<ul>
+<li>Closing the Distribution Gap in Adversarial Training for LLMs</li>
+<li>AIC CTU@AVerImaTeC: dual-retriever RAG for image-text fact checking</li>
+<li>Making Large Language Models Speak Tulu: Structured Prompting for an Extremely Low-Resource Language</li>
+<li>I actually hate ChatGPT now</li>
+<li>#Keep4o: Why OpenAI’s decision to remove GPT 4o is sparking outrage online?</li>
+<li>Discovering Implicit Large Language Model Alignment Objectives</li>
+<li>FinancialContent - Anthropic Unleashes Claude Sonnet 4.6: The “Workhorse” AI Model That Outpaces Flagships and Ignites the Agentic Revolution</li>
+<li>PERSONA: Dynamic and Compositional Inference-Time Personality Control via Activation Vector Algebra</li>
+</ul>]]></content:encoded>
+      <pubDate>Wed, 18 Feb 2026 08:00:00 GMT</pubDate>
+      <enclosure url="https://pub-8edcf00b602e4f77ab5a5eb58186613f.r2.dev/episodes/2026-02-18.mp3" 
+                 length="9172575" 
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">gvt-ai-podcast-2026-02-18</guid>
+      <itunes:duration>9:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>AI News Digest - Feb 17, 2026</title>
       <description>Today's AI news covers: ChatGPT vs. Gemini vs. Claude: How Generative AI Strategy Is Splitting by Workplace Purpose - KMJ, Anthropic, Pentagon Reportedly at Odds Over How Military Will Use Claude AI | PCMag, OpenAI Deprecates GPT-4o Access: Global Impact and Developer Alternatives | Enterprise Unified LLM API Gateway (One Key for All Models) | n1n.ai, A Multi-Agent Framework for Medical AI: Leveraging Fine-Tuned GPT, LLaMA, and DeepSeek R1 for Evidence-Based and Bias-Aware Clinical Query Processing, OpenAI Drops “Safety” and “No Financial Motive” from Mission, LLM Updates - Latest AI Model Releases, and 6 more stories.</description>
       <content:encoded><![CDATA[<p>Today's AI news digest:</p>
